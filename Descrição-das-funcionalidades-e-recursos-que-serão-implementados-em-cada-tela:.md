@@ -3,3 +3,9 @@
 A tela inicial funcionará como um login do usuário. Após o usuário inserir os dados de cadastro, um botão ira direciona-lo para a tela principal.
 
 A tela principal vai mostrar os três tipos de ranking que escolhemos, de surfe, de banho, e praias de acesso por meio de trilhas.
+
+Ao clicarem uma das praias, o usuário será direcionado para uma página específica para cada praia, onde será mostrada uma foto, informações sobre ela, e um mapa que mostra a localização dessa praia.
+
+## Protótipo de alta definição e mapa de navegação:
+
+![imglogin](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/e79e6179-b6fa-469f-931d-3765d0b0155b)
