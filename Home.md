@@ -1,5 +1,5 @@
 # Projeto SeaHint
-**
+---
 
 ### Qual é a proposta?
 ***
