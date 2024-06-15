@@ -9,10 +9,10 @@ Ao clicarem uma das praias, o usuário será direcionado para uma página espec�
 ## Protótipo de alta definição e mapa de navegação:
 
 ## Tela de login:
-# Protótipo:
+### Protótipo:
 ![imglogin](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/e79e6179-b6fa-469f-931d-3765d0b0155b)
 
-# Widgets:
+### Widgets:
 ![loginwidgets](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/18755d4f-1f50-4627-9a7c-88e7ea5a0ed0)
 
 ## Tela principal:
