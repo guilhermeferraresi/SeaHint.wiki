@@ -9,5 +9,8 @@ Ao clicarem uma das praias, o usuário será direcionado para uma página espec�
 ## Protótipo de alta definição e mapa de navegação:
 
 ![imglogin](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/e79e6179-b6fa-469f-931d-3765d0b0155b)
-![telapraia](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/45c31240-a1be-4aeb-904c-eb8294e12b96)
+
 ![telaprincipal](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/0ab35bda-d780-4e8c-8f7c-00591180cf58)
+
+![telapraia](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/45c31240-a1be-4aeb-904c-eb8294e12b96)
+
