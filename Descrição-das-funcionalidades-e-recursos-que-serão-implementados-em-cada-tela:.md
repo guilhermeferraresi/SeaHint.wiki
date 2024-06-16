@@ -30,3 +30,8 @@ Ao clicarem uma das praias, o usuário será direcionado para uma página espec�
 
 ### Widgets:
 ![praiawidgets](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/b436274a-ae3c-49d7-8caa-e8cc10de3601)
+
+
+## Mapa de navegação:
+![mapanavegacao](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/02eecbf5-22d8-48c8-9fd8-3cf62751ae17)
+
