@@ -16,8 +16,17 @@ Ao clicarem uma das praias, o usuário será direcionado para uma página espec�
 ![loginwidgets](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/18755d4f-1f50-4627-9a7c-88e7ea5a0ed0)
 
 ## Tela principal:
+### Protótipo:
 ![telaprincipal](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/0ab35bda-d780-4e8c-8f7c-00591180cf58)
 
+### Widgets:
+
+![principalwidgets](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/9a136525-6b44-4b80-a597-779ad5a7791e)
+
 ## Tela de cada praia:
+
+### Protótipo:
 ![telapraia](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/45c31240-a1be-4aeb-904c-eb8294e12b96)
 
+### Widgets:
+![praiawidgets](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/b436274a-ae3c-49d7-8caa-e8cc10de3601)
