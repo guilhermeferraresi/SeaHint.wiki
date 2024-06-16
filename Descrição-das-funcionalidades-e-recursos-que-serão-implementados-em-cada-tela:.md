@@ -77,4 +77,5 @@ Ao clicarem uma das praias, o usuário será direcionado para uma página espec�
 
 ## Mapa de navegação:
 ![mapanavegacao](https://github.com/guilhermeferraresi/SeaHint/assets/93219987/02eecbf5-22d8-48c8-9fd8-3cf62751ae17)
+
 A primeira tela, é a de login, onde o usuário ira colocar seus dados e clicar no botão "Entrar". Ao clicar nesse botão, ele será direcionado para a página principal, onde vai ficar o ranking com todas as praias. Quando ele clicar em uma dessas praias, ele vai ser direcionado para uma pagina específica de cada praia, onde será mostrada uma foto, informações e um mapa da localização da praia.
