@@ -2,8 +2,12 @@
 
 ## Qual é a proposta?
 
-A proposta do aplicativo SeaHint é facilitar o acesso e aprimorar a experiência de visitantes às praias do litoral paulista. As praias estariam listadas em um ranking de acordo com os interesses buscados, como praias para surfing, praias de banho, praias para pescaria e entre outros.
+O aplicativo SeaHint tem como objetivo transformar a experiência dos turistas no litoral paulista, proporcionando um acesso fácil e personalizado às melhores praias da região. O app oferece uma curadoria das praias, classificadas de acordo com o perfil e preferências do usuário, como praias para surfe, banho, pescaria, caminhadas, entre outras atividades. Além disso, SeaHint visa promover destinos menos conhecidos, contribuindo para o desenvolvimento do turismo local e valorizando o patrimônio natural.
 
 ## Pesquisa e justificativa da relevância do tema:
 
-O litoral paulista é um destino muito procurado em feriados, nas férias ou até mesmo em fins de semana normais, segundo um estudo realizado pelo Sebrae, 43% do público paulista tem interesse em passar os feriados no litoral paulista, além disso, no Brasil cerca de 75% da população vai ao menos uma vez no ano pra praia, e o objetivo do nosso aplicativo é justamente listar as melhores praias do litoral do litoral paulista de acordo com o interesse buscado pelo turista, seja ele relaxar em uma praia mais tranquila, ou curtir um mar mais agitado em praias de surfe. Esse aplicativo também permitira que praias bonitas porém pouco conhecidas, se tornem visíveis, movimentando o turismo da região, consequentemente aumentando o capital gerado nas cidades litorâneas.
+O litoral paulista é um dos destinos mais procurados por turistas, especialmente em períodos de feriado, férias e fins de semana. De acordo com uma pesquisa do Sebrae, 43% dos paulistas preferem o litoral paulista para suas viagens de lazer. Além disso, dados nacionais revelam que cerca de 75% da população brasileira visita praias ao menos uma vez por ano.
+
+No entanto, muitos desses visitantes limitam-se a praias populares, ignorando outras opções igualmente ou até mais atraentes. O SeaHint busca mudar essa realidade, oferecendo um guia completo e acessível que destaca não apenas os destinos mais conhecidos, mas também praias menos frequentadas que têm potencial de atrair turistas em busca de novas experiências.
+
+Essa proposta vai ao encontro de uma tendência crescente de turismo sustentável, incentivando o fluxo de visitantes para áreas menos exploradas, o que beneficia as comunidades locais e alivia a pressão sobre as praias mais movimentadas. Dessa forma, o SeaHint contribui tanto para a satisfação dos turistas quanto para o desenvolvimento econômico das regiões litorâneas paulistas.
